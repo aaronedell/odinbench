@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "python_weather",
+      "category": "code",
+      "prompt": "Write a minimal Python function get_weather(city) that fetches the current temperature from wttr.in using only urllib from the standard library. Return a dict with city, temp_c, and summary. Return a dict containing error if the request fails. Output only Python code, with no Markdown fences.",
+      "rubric": [
+        "Defines get_weather(city)",
+        "Uses urllib and no third-party HTTP library",
+        "Returns the requested fields and handles request errors",
+        "Contains syntactically valid Python with no Markdown fences"
+      ]
+    },
+    {
+      "id": "rate_limit_math",
+      "category": "reasoning",
+      "prompt": "An API plan allows 1,000 requests per month. A script polls every four hours. Using a 30-day month, calculate the monthly request count and say whether it fits the plan. Show the arithmetic.",
+      "rubric": [
+        "Computes 6 requests per day",
+        "Computes 180 requests per 30-day month",
+        "States that 180 fits within the 1,000-request limit"
+      ]
+    },
+    {
+      "id": "llm_cost",
+      "category": "reasoning",
+      "prompt": "A model call uses 12,000 input tokens and 800 output tokens. Pricing is $15 per million input tokens and $75 per million output tokens. Calculate the total cost in dollars to four decimal places and show the breakdown.",
+      "rubric": [
+        "Calculates input cost as $0.18",
+        "Calculates output cost as $0.06",
+        "Calculates total cost as $0.2400"
+      ]
+    },
+    {
+      "id": "strict_json",
+      "category": "format",
+      "prompt": "Extract the battery percentage and generated energy from this line as strict JSON with keys battery_pct (integer) and generated_kwh (number): 'SYSTEM: battery 97%, generated today 96.0 kWh'. Output only the JSON object.",
+      "rubric": [
+        "Output is valid JSON with no Markdown fences or prose",
+        "battery_pct is the integer 97",
+        "generated_kwh is 96.0"
+      ]
+    },
+    {
+      "id": "concise_alert",
+      "category": "writing",
+      "prompt": "Write a two-sentence alert saying an API refresh token expires in two days and the operator must run `python3 auth.py --setup` to renew it. Be direct. No greeting.",
+      "rubric": [
+        "Says the token expires in two days",
+        "Includes the exact command python3 auth.py --setup",
+        "Uses exactly two sentences and no greeting"
+      ]
+    }
+  ]
+}
